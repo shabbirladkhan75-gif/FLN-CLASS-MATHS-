@@ -1,0 +1,6 @@
+{
+  "name": "FLN Maths",
+  "description": "Shabbir Khan FLN Maths Learning Centre for Urdu-medium school Grades 3 to 7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
